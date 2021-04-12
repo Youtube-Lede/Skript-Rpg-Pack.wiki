@@ -12,5 +12,3 @@
 # GUI
 
 - [스텟GUI](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/GUI#%EC%8A%A4%ED%85%9F-gui)
-- [커맨드]()
-- [APIs]()
