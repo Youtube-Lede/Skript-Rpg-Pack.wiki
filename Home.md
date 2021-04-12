@@ -12,6 +12,13 @@
 - [스텟GUI 옵션](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/GUI#%EC%8A%A4%ED%85%9F-gui)
 - [EXP 시스템 세부 설정](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EB%A0%88%EB%B2%A8-%EA%B2%BD%ED%97%98%EC%B9%98#%EB%A0%88%EB%B2%A8%EA%B2%BD%ED%97%98%EC%B9%98-%EC%84%B8%EB%B6%80-%EC%84%A4%EC%A0%95)
 
+## 명령어
+- [출력 명령어](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EB%AA%85%EB%A0%B9%EC%96%B4#%EC%B6%9C%EB%A0%A5-%EB%AA%85%EB%A0%B9%EC%96%B4)
+- [리로드 명령어](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EB%AA%85%EB%A0%B9%EC%96%B4#%EB%A6%AC%EB%A1%9C%EB%93%9C-%EB%AA%85%EB%A0%B9%EC%96%B4)
+- [디버그 명령어](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EB%AA%85%EB%A0%B9%EC%96%B4#%EB%94%94%EB%B2%84%EA%B7%B8-%EB%AA%85%EB%A0%B9%EC%96%B4)
+- [유저 명령어](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EB%AA%85%EB%A0%B9%EC%96%B4#%EC%9C%A0%EC%A0%80-%EC%BB%A4%EB%A7%A8%EB%93%9C)
+- [유틸 명령어](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EB%AA%85%EB%A0%B9%EC%96%B4#%EC%9C%A0%ED%8B%B8-%EC%BB%A4%EB%A7%A8%EB%93%9C)
+
 ## 스텟
 - [메인 스텟](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EC%8A%A4%ED%85%9F#%EB%A9%94%EC%9D%B8-%EC%8A%A4%ED%85%9F)
 - [세부 스텟](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EC%8A%A4%ED%85%9F#%EC%84%B8%EB%B6%80-%EC%8A%A4%ED%85%9F)
