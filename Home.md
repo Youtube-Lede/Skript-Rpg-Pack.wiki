@@ -1,1 +1,2 @@
-Welcome to the Skript-Rpg-Pack wiki!
+# 스텟
+
