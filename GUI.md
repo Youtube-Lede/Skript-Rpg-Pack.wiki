@@ -45,7 +45,7 @@
 ```
 
 ## GUI 명령어
-- [GUI 명령어]
+- [스텟 정보 GUI](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EB%AA%85%EB%A0%B9%EC%96%B4#%EC%8A%A4%ED%85%9F-gui%EB%A5%BC-%EC%98%A4%ED%94%88%ED%95%A9%EB%8B%88%EB%8B%A4)
 
 ## GUI API
 - [GUI API]
