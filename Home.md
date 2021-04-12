@@ -1,3 +1,9 @@
+# 제작 환경
+- Spigot 1.16.5
+- Skript 2.5.3
+- SkQuery 4.1.4
+- Skellett 1.9.11
+
 # 옵션
 - [기본 스텟 옵션](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EC%8A%A4%ED%85%9F#%EA%B8%B0%EB%B3%B8-%EC%8A%A4%ED%85%9F-%EC%98%B5%EC%85%98)
 - [세부 스텟 제한](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EC%8A%A4%ED%85%9F#%EC%84%B8%EB%B6%80-%EC%8A%A4%ED%85%9F-%EC%A0%9C%ED%95%9C)
