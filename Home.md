@@ -27,7 +27,7 @@
 - [스텟GUI](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/GUI#%EC%8A%A4%ED%85%9F-gui)
 
 ## 레벨 / 경험치
-- [EXP](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EB%A0%88%EB%B2%A8-%EA%B2%BD%ED%97%98%EC%B9%98#%EB%A0%88%EB%B2%A8%EA%B2%BD%ED%97%98%EC%B9%98-%EC%8B%9C%EC%8A%A4%ED%85%9C)
+- [EXP](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EB%A0%88%EB%B2%A8%EA%B3%BC-%EA%B2%BD%ED%97%98%EC%B9%98#%EB%A0%88%EB%B2%A8%EA%B2%BD%ED%97%98%EC%B9%98-%EC%8B%9C%EC%8A%A4%ED%85%9C)
 
 ## 플레이 정보
 - [플레이 정보](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%A0%95%EB%B3%B4#%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%A0%95%EB%B3%B4)
