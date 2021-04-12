@@ -19,6 +19,9 @@
 - [유저 명령어](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EB%AA%85%EB%A0%B9%EC%96%B4#%EC%9C%A0%EC%A0%80-%EC%BB%A4%EB%A7%A8%EB%93%9C)
 - [유틸 명령어](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EB%AA%85%EB%A0%B9%EC%96%B4#%EC%9C%A0%ED%8B%B8-%EC%BB%A4%EB%A7%A8%EB%93%9C)
 
+## APIs
+- [플레이어에게 경험치 지급하기](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/APIs#%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EC%97%90%EA%B2%8C-%EA%B2%BD%ED%97%98%EC%B9%98%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%A7%80%EA%B8%89%ED%95%98%EB%82%98%EC%9A%94)
+
 ## 스텟
 - [메인 스텟](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EC%8A%A4%ED%85%9F#%EB%A9%94%EC%9D%B8-%EC%8A%A4%ED%85%9F)
 - [세부 스텟](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EC%8A%A4%ED%85%9F#%EC%84%B8%EB%B6%80-%EC%8A%A4%ED%85%9F)
