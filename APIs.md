@@ -15,7 +15,7 @@ command /getExp:
     rpp_RunExp(player, 1)
 ```
 ## 옵션
-### 설정한 기본 스텟들을 다른 스크립트에서 어떻게 불러올 수 있나요?
+### 설정한 기본 스텟들을 다른 스크립트에서 어떻게 불러오나요?
 - stat-setting.sk 에서 다음 함수를 제공합니다.
 ```
 - rpp_GetHealthScale() :: number:
@@ -57,5 +57,48 @@ command /getExp:
 command /basicAtk:
   trigger:
     set {_atk} to rpp_GetBasicAtk()
+    send "%{_atk}%" to player
+```
+
+***
+
+### 설정한 세부 스텟 최대치 제한을 다른 스크립트에서 어떻게 불러오나요?
+- stat-setting.sk 에서 다음 함수를 제공합니다.
+```
+- rpp_GetMaxHp() :: number:
+  ㄴ 최대 체력 제한값을 반환합니다.
+
+- rpp_GetMaxHpR() :: number:
+  ㄴ 최대 체력재생 제한값을 반환합니다.
+
+- rpp_GetMaxAtk() :: number:
+  ㄴ 최대 공격력 제한값을 반환합니다.
+
+- rpp_GetMaxDef() :: number:
+  ㄴ 최대 방어력 제한값을 반환합니다.
+
+- rpp_GetMaxSpd() :: number:
+  ㄴ 최대 이동속도 제한값을 반환합니다.
+
+- rpp_GetMaxCrC() :: number:
+  ㄴ 최대 치명타 확률 제한값을 반환합니다.
+
+- rpp_GetMaxCrD() :: number:
+  ㄴ 최대 치명타 데미지 제한값을 반환합니다.
+
+- rpp_GetMaxDeP() :: number:
+  ㄴ 최대 방어력 관통 제한값을 반환합니다.
+
+- rpp_GetMaxCrCI() :: number:
+  ㄴ 최대 치명타 저항 제한값을 반환합니다.
+
+- rpp_GetMaxDePI() :: number:
+  ㄴ 최대 방어력 관통 제한값을 반환합니다.
+```
+- 제공되는 함수를 이용하여 다음과 같이 값을 불러올 수 있습니다.
+```
+command /maxAtk:
+  trigger:
+    set {_atk} to rpp_GetMaxAtk()
     send "%{_atk}%" to player
 ```
