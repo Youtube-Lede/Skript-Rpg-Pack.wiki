@@ -15,7 +15,7 @@ command /getExp:
     rpp_RunExp(player, 1)
 ```
 ## 스텟
-### 설정한 기본 스텟들을 다른 스크립트에서 어떻게 불러오나요?
+### 옵션에서 설정한 기본 스텟들을 다른 스크립트에서 어떻게 불러오나요?
 - stat-setting.sk 에서 다음 함수를 제공합니다.
 ```
 - rpp_GetHealthScale() :: number:
@@ -62,7 +62,7 @@ command /basicAtk:
 
 ***
 
-### 설정한 세부 스텟 최대치 제한을 다른 스크립트에서 어떻게 불러오나요?
+### 옵션에서 설정한 세부 스텟 최대치 제한을 다른 스크립트에서 어떻게 불러오나요?
 - stat-setting.sk 에서 다음 함수를 제공합니다.
 ```
 - rpp_GetMaxHp() :: number:
@@ -105,7 +105,7 @@ command /maxAtk:
 
 ***
 
-### 설정한 메인 스텟 최대치 제한을 다른 스크립트에서 어떻게 불러오나요?
+### 옵션에서 설정한 메인 스텟 최대치 제한을 다른 스크립트에서 어떻게 불러오나요?
 - stat-setting.sk 에서 다음 함수를 제공합니다.
 ```
 - rpp_GetMaxUpgrade_Sft() :: number:
@@ -129,4 +129,61 @@ command /maxSft:
   trigger:
     set {_sft} to rpp_GetMaxUpgrade_Sft()
     send "%{_sft}%" to player
+```
+
+***
+
+### 옵션에서 설정한 메인 스텟의 세부 스텟 활성화 상태를 다른 스크립트에서 어떻게 불러오나요?
+- stat-setting.sk 에서 다음 함수를 제공합니다.
+```
+# 신속(Sft), 치명(Ftl), 인내(Ptn), 숙련(Skl), 제압(Spr)
+
+- rpp_GetState_Sft_Hp() :: boolean:
+  ㄴ 신속 스텟의 체력 증가 활성화 상태 반환
+
+- rpp_GetState_Sft_HpR() :: boolean:
+  ㄴ 신속 스텟의 체력 재생 증가 활성화 상태 반환
+
+- rpp_GetState_Sft_Atk() :: boolean:
+  ㄴ 신속 스텟의 공격력 증가 활성화 상태 반환
+
+- rpp_GetState_Sft_Def() :: boolean:
+  ㄴ 신속 스텟의 방어력 증가 활성화 상태 반환
+
+- rpp_GetState_Sft_Spd() :: boolean:
+  ㄴ 신속 스텟의 이동속도 증가 활성화 상태 반환
+
+- rpp_GetState_Sft_CrC() :: boolean:
+  ㄴ 신속 스텟의 치명타 확률 증가 활성화 상태 반환
+
+- rpp_GetState_Sft_CrD() :: boolean:
+  ㄴ 신속 스텟의 치명타 데미지 증가 활성화 상태 반환
+
+- rpp_GetState_Sft_DeP() :: boolean:
+  ㄴ 신속 스텟의 방어력 관통 증가 활성화 상태 반환
+
+- rpp_GetState_Sft_CrCI() :: boolean:
+  ㄴ 신속 스텟의 치명타 저항 활성화 상태 반환
+
+- rpp_GetState_Sft_DePI() :: boolean:
+  ㄴ 신속 스텟의 방어력 관통 저항 활성화 상태 반환
+```
+- 제공되는 함수를 이용하여 다음과 같이 값을 불러올 수 있습니다.
+```
+command /state:
+  trigger:
+    if rpp_GetState_Sft_Atk() is true:
+     send "신속 스텟의 공격력 세부스텟이 활성화 상태입니다."
+```
+- 다른 메인 스텟의 정보 반환은 다음과 같이 불러올 수 있습니다.
+```
+command /state:
+  trigger:
+    if rpp_GetState_Ftl_Atk() is true:
+     send "치명 스텟의 공격력 세부스텟이 활성화 상태입니다."
+
+command /state:
+  trigger:
+    if rpp_GetState_Ptn_Atk() is true:
+     send "인내 스텟의 공격력 세부스텟이 활성화 상태입니다."
 ```
