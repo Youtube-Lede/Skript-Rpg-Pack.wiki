@@ -187,3 +187,59 @@ command /state:
     if rpp_GetState_Ptn_Atk() is true:
      send "인내 스텟의 공격력 세부스텟이 활성화 상태입니다."
 ```
+
+***
+
+
+### 옵션에서 설정한 메인 스텟의 세부 스텟 증가 비율을 다른 스크립트에서 어떻게 불러오나요?
+- stat-setting.sk 에서 다음 함수를 제공합니다.
+```
+- rpp_GetEff_Sft_Hp() :: number:
+  ㄴ 신속 스텟 체력 증가 비율 반환
+
+- rpp_GetEff_Sft_HpR() :: number:
+  ㄴ 신속 스텟 체력 재생 증가 비율 반환
+
+- rpp_GetEff_Sft_Atk() :: number:
+  ㄴ 신속 스텟 공격력 증가 비율 반환
+
+- rpp_GetEff_Sft_Def() :: number:
+  ㄴ 신속 스텟 방어력 증가 비율 반환
+
+- rpp_GetEff_Sft_Spd() :: number:
+  ㄴ 신속 스텟 이동속도 증가 비율 반환
+
+- rpp_GetEff_Sft_CrC() :: number:
+  ㄴ 신속 스텟 치명타 증가 비율 반환
+
+- rpp_GetEff_Sft_CrD() :: number:
+  ㄴ 신속 스텟 치명타 데미지 증가 비율 반환
+
+- rpp_GetEff_Sft_DeP() :: number:
+  ㄴ 신속 스텟 방어력 관통 증가 비율 반환
+
+- rpp_GetEff_Sft_CrCI() :: number:
+  ㄴ 신속 스텟 치명타 저항 증가 비율 반환
+
+- rpp_GetEff_Sft_DePI() :: number:
+  ㄴ 신속 스텟 방어력 관통 저항 비율 반환
+```
+- 제공되는 함수를 이용하여 다음과 같이 값을 불러올 수 있습니다.
+```
+command /atk:
+  trigger:
+    set {_atk} to rpp_GetEff_Sft_Atk()
+    send "신속 스텟 공격력 증가 : %{_atk}%" to player
+```
+- 다른 메인 스텟의 정보 반환은 다음과 같이 불러올 수 있습니다.
+```
+command /atk:
+  trigger:
+    set {_atk} to rpp_GetEff_Ftl_Atk()
+    send "치명 스텟 공격력 증가 : %{_atk}%" to player
+ 
+command /atk:
+  trigger:
+    set {_atk} to rpp_GetEff_Ptn_Atk()
+    send "인내 스텟 공격력 증가 : %{_atk}%" to player
+```
