@@ -14,7 +14,7 @@ command /getExp:
   trigger:
     rpp_RunExp(player, 1)
 ```
-## 옵션
+## 스텟
 ### 설정한 기본 스텟들을 다른 스크립트에서 어떻게 불러오나요?
 - stat-setting.sk 에서 다음 함수를 제공합니다.
 ```
