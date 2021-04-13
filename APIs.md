@@ -102,3 +102,31 @@ command /maxAtk:
     set {_atk} to rpp_GetMaxAtk()
     send "%{_atk}%" to player
 ```
+
+***
+
+### 설정한 메인 스텟 최대치 제한을 다른 스크립트에서 어떻게 불러오나요?
+- stat-setting.sk 에서 다음 함수를 제공합니다.
+```
+- rpp_GetMaxUpgrade_Sft() :: number:
+  ㄴ 신속 스텟 제한값을 반환합니다.
+
+- rpp_GetMaxUpgrade_Ftl() :: number:
+  ㄴ 치명 스텟 제한값을 반환합니다.
+
+- rpp_GetMaxUpgrade_Ptn() :: number:
+  ㄴ 인내 스텟 제한값을 반환합니다.
+
+- rpp_GetMaxUpgrade_Skl() :: number:
+  ㄴ 숙련 스텟 제한값을 반환합니다.
+
+- rpp_GetMaxUpgrade_Spr() :: number:
+  ㄴ 제압 스텟 제한값을 반환합니다.
+```
+- 제공되는 함수를 이용하여 다음과 같이 값을 불러올 수 있습니다.
+```
+command /maxSft:
+  trigger:
+    set {_sft} to rpp_GetMaxUpgrade_Sft()
+    send "%{_sft}%" to player
+```
