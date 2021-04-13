@@ -40,4 +40,4 @@
 - [플레이 정보](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%A0%95%EB%B3%B4#%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%A0%95%EB%B3%B4)
 
 ## 그 외 도움 되는 것들
-- [변수 .CSV 파일 분할하기]()
+- [변수 .CSV 파일 분할하기](https://www.koreaminecraft.net/scriptqna/1674365)
