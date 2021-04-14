@@ -1,3 +1,22 @@
+## 플레이 정보
+### 서버에 접속한 적이 있는 모든 플레이어 목록은 어떻게 불러오나요?
+- stat-player.sk 에서 다음 함수를 제공합니다.
+```
+- rpp_GetPlayerList() :: offlineplayers:
+  ㄴ 접속한 모든 플레이어 목록을 반환
+
+- rpp_GetUUIDList() :: strings:
+  ㄴ 접속한 모든 플레이어의 UUID 목록을 반환
+```
+- 제공되는 함수를 이용하여 다음과 같이 사용할 수 있습니다.
+```
+command /allPlayer:
+  trigger:
+    set {_players::*} to rpp_GetPlayerList()
+    set {_size} to size of {_players::*}
+    send "지금까지 서버에 %{_size}%명의 플레이어가 방문하였습니다."
+```
+
 ## 레벨과 경험치
 ### 레벨과 경험치 옵션은 어떻게 불러오나요?
 - stat-setting.sk 에서 다음 함수를 제공합니다.
