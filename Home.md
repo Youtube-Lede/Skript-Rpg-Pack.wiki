@@ -4,13 +4,13 @@
 - [Discord - AnotherLevel Official](https://discord.gg/ZZc7fBK)
 - [Discord - MingCraft](https://discord.gg/49HEWTA)
 
+
 ## 제작 환경
 - Spigot 1.16.5
 - Skript 2.5.3
 - SkQuery 4.1.4
 - Skellett 1.9.11
 
-***
 
 ## 옵션
 - [기본 스텟 옵션](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EC%8A%A4%ED%85%9F#%EA%B8%B0%EB%B3%B8-%EC%8A%A4%ED%85%9F-%EC%98%B5%EC%85%98)
@@ -20,7 +20,6 @@
 - [스텟GUI 옵션](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/GUI#%EC%8A%A4%ED%85%9F-gui)
 - [EXP 시스템 세부 설정](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EB%A0%88%EB%B2%A8%EA%B3%BC-%EA%B2%BD%ED%97%98%EC%B9%98#%EB%A0%88%EB%B2%A8%EA%B2%BD%ED%97%98%EC%B9%98-%EC%84%B8%EB%B6%80-%EC%84%A4%EC%A0%95)
 
-***
 
 ## 명령어
 - [출력 명령어](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EB%AA%85%EB%A0%B9%EC%96%B4#%EC%B6%9C%EB%A0%A5-%EB%AA%85%EB%A0%B9%EC%96%B4)
@@ -29,7 +28,6 @@
 - [유저 명령어](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EB%AA%85%EB%A0%B9%EC%96%B4#%EC%9C%A0%EC%A0%80-%EC%BB%A4%EB%A7%A8%EB%93%9C)
 - [유틸 명령어](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%EB%AA%85%EB%A0%B9%EC%96%B4#%EC%9C%A0%ED%8B%B8-%EC%BB%A4%EB%A7%A8%EB%93%9C)
 
-***
 
 ## APIs
 ### 레벨과 경험치
@@ -48,7 +46,6 @@
 - [메인 스텟의 세부 스텟 활성화 상태 불러오기](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/APIs#%EC%98%B5%EC%85%98%EC%97%90%EC%84%9C-%EC%84%A4%EC%A0%95%ED%95%9C-%EB%A9%94%EC%9D%B8-%EC%8A%A4%ED%85%9F%EC%9D%98-%EC%84%B8%EB%B6%80-%EC%8A%A4%ED%85%9F-%ED%99%9C%EC%84%B1%ED%99%94-%EC%83%81%ED%83%9C%EB%A5%BC-%EB%8B%A4%EB%A5%B8-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EC%97%90%EC%84%9C-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%B6%88%EB%9F%AC%EC%98%A4%EB%82%98%EC%9A%94)
 - [메인 스텟의 세부 스텟 증가 비율 불러오기](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/APIs#%EC%98%B5%EC%85%98%EC%97%90%EC%84%9C-%EC%84%A4%EC%A0%95%ED%95%9C-%EB%A9%94%EC%9D%B8-%EC%8A%A4%ED%85%9F%EC%9D%98-%EC%84%B8%EB%B6%80-%EC%8A%A4%ED%85%9F-%EC%A6%9D%EA%B0%80-%EB%B9%84%EC%9C%A8%EC%9D%84-%EB%8B%A4%EB%A5%B8-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EC%97%90%EC%84%9C-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%B6%88%EB%9F%AC%EC%98%A4%EB%82%98%EC%9A%94)
 
-***
 
 ## 정보
 ### 스텟
@@ -64,7 +61,6 @@
 ### 플레이 정보
 - [플레이 정보](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%A0%95%EB%B3%B4#%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%A0%95%EB%B3%B4)
 
-***
 
 ## 그 외 도움 되는 것들
 - [변수 .CSV 파일 분할하기](https://www.koreaminecraft.net/scriptqna/1674365)
