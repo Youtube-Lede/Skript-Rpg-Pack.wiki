@@ -29,6 +29,7 @@
 ### 레벨과 경험치
 - [플레이어에게 경험치 지급하기](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/APIs#%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EC%97%90%EA%B2%8C-%EA%B2%BD%ED%97%98%EC%B9%98%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%A7%80%EA%B8%89%ED%95%98%EB%82%98%EC%9A%94)
 - [레벨업에 필요한 경험치 확인하기](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/APIs#%EB%A0%88%EB%B2%A8%EC%97%85%EC%97%90-%ED%95%84%EC%9A%94%ED%95%9C-%EA%B2%BD%ED%97%98%EC%B9%98%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%99%95%EC%9D%B8%ED%95%98%EB%82%98%EC%9A%94)
+- [레벨과 경험치 데이터 생성 및 초기화하기](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/APIs#%EB%A0%88%EB%B2%A8%EA%B3%BC-%EA%B2%BD%ED%97%98%EC%B9%98-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%83%9D%EC%84%B1%EC%B4%88%EA%B8%B0%ED%99%94-%ED%95%98%EB%82%98%EC%9A%94)
 
 ### 스텟
 - [기본 스텟 옵션 불러오기](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/APIs#%EC%98%B5%EC%85%98%EC%97%90%EC%84%9C-%EC%84%A4%EC%A0%95%ED%95%9C-%EA%B8%B0%EB%B3%B8-%EC%8A%A4%ED%85%9F%EB%93%A4%EC%9D%84-%EB%8B%A4%EB%A5%B8-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EC%97%90%EC%84%9C-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%B6%88%EB%9F%AC%EC%98%A4%EB%82%98%EC%9A%94)
