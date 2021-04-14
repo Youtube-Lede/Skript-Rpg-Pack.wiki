@@ -1,7 +1,7 @@
 ## 개발자 정보
 - Auther: Lede
-- E-mail: lede.7716@gmail.com
 - Discord: 민석#9661
+- E-mail: lede.7716@gmail.com
 - [Blog - Lede's Archive](https://lede-archive.tistory.com/)
 - [Youtube](https://www.youtube.com/channel/UCgwJYHQsbW_cPWfOFXo0XXQ)
 - [Discord - AnotherLevel Official](https://discord.gg/ZZc7fBK)
