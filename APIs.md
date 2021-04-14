@@ -484,3 +484,199 @@ command /atk:
     set {_atk} to rpp_GetEff_Ptn_Atk()
     send "인내 스텟 공격력 증가 : %{_atk}%" to player
 ```
+
+## GUI
+### GUI는 어떻게 제작하나요?
+- 먼저 스텟 아이콘을 반환하는 함수를 하나 선언합니다.
+```
+function createIcon_Sft() :: item: # 신속 스텟 아이콘 제작 함수 선언
+```
+- stat-setting.sk 에서 설정한 아이콘의 타입과 이름을 불러와 함수 내부에 추가합니다.
+```
+function createIcon_Sft() :: item:
+  set {_item} to rpp_GetStatGUI_Sft_Type() # 아이콘의 타입을 반환
+  set {_name} to rpp_GetStatGUI_Sft_Name() # 아이콘의 이름을 반환
+```
+- 다음으로 아이템의 로어가 필요하다면 로어를 작성합니다.
+```
+function createIcon_Sft() :: item:
+  set {_item} to rpp_GetStatGUI_Sft_Type() # 아이콘의 타입을 반환
+  set {_name} to rpp_GetStatGUI_Sft_Name() # 아이콘의 이름을 반환
+  add "&f로어 1" to {_lore::*} # 첫번째줄 로어 추가
+  add "&e로어 2" to {_lore::*} # 두번째줄 로어 추가
+```
+- 이제 아이콘을 생성해줍니다.
+```
+function createIcon_Sft() :: item:
+  set {_item} to rpp_GetStatGUI_Sft_Type() # 아이콘의 타입을 반환
+  set {_name} to rpp_GetStatGUI_Sft_Name() # 아이콘의 이름을 반환
+  add "&f로어 1" to {_lore::*} # 첫번째줄 로어 추가
+  add "&e로어 2" to {_lore::*} # 두번째줄 로어 추가
+  set {_icon} to {_item} named {_name} with lore {_lore::*}
+```
+- 생성한 아이콘을 반환하고 함수 제작을 마무리합니다.
+```
+function createIcon_Sft() :: item:
+  set {_item} to rpp_GetStatGUI_Sft_Type() # 아이콘의 타입을 반환
+  set {_name} to rpp_GetStatGUI_Sft_Name() # 아이콘의 이름을 반환
+  add "&f로어 1" to {_lore::*} # 첫번째줄 로어 추가
+  add "&e로어 2" to {_lore::*} # 두번째줄 로어 추가
+  set {_icon} to {_item} named {_name} with lore {_lore::*}
+  return {_icon}
+```
+- 같은 방법으로 필요한 만큼의 스텟 아이콘을 제작합니다.
+- 신속(Sft), 치명(Ftl), 인내(Ptn), 숙련(Skl), 제압(Spr) 의 총 5개의 스텟까지 추가할 수 있습니다.
+```
+#신속 스텟 아이콘
+function createIcon_Sft() :: item:
+  set {_item} to rpp_GetStatGUI_Sft_Type() # 아이콘의 타입을 반환
+  set {_name} to rpp_GetStatGUI_Sft_Name() # 아이콘의 이름을 반환
+  add "&f로어 1" to {_lore::*} # 첫번째줄 로어 추가
+  add "&e로어 2" to {_lore::*} # 두번째줄 로어 추가
+  set {_icon} to {_item} named {_name} with lore {_lore::*}
+  return {_icon}
+
+#치명 스텟 아이콘
+function createIcon_Ftl() :: item:
+  set {_item} to rpp_GetStatGUI_Ftl_Type() # 아이콘의 타입을 반환
+  set {_name} to rpp_GetStatGUI_Ftl_Name() # 아이콘의 이름을 반환
+  add "&f로어 1" to {_lore::*} # 첫번째줄 로어 추가
+  add "&e로어 2" to {_lore::*} # 두번째줄 로어 추가
+  set {_icon} to {_item} named {_name} with lore {_lore::*}
+  return {_icon}
+```
+- 다음으로 GUI를 생성하고 반환하는 함수를 선언합니다.
+```
+function statGUI() :: inventory:
+```
+- stat-setting.sk 에서 설정한 GUI의 이름을 불러옵니다.
+```
+function statGUI() :: inventory:
+  set {_title} to rpp_GetStatGUI_Title() # GUI 타이틀 로드
+```
+- 위에서 제작한 함수를 사용하여, GUI에서 사용할 스텟 아이콘을 불러옵니다.
+```
+function statGUI() :: inventory:
+  set {_title} to rpp_GetStatGUI_Title() # GUI 타이틀 로드
+  set {_icon.sft} to createIcon_Sft() # 제작한 신속 아이콘 로드
+  set {_icon.ftl} to createIcon_Ftl() # 제작한 치명 아이콘 로드
+```
+- GUI로 사용할 인벤토리를 생성해줍니다.
+```
+function statGUI() :: inventory:
+  set {_title} to rpp_GetStatGUI_Title() # GUI 타이틀 로드
+  set {_icon.sft} to createIcon_Sft() # 제작한 신속 아이콘 로드
+  set {_icon.ftl} to createIcon_Ftl() # 제작한 치명 아이콘 로드
+  set {_inv} to chest with 3 row named {_title} # {_title}을 이름으로 갖고 3줄인 창고 GUI를 생성
+```
+- 생성한 인벤토리에 아이콘을 배치해줍니다.
+```
+function statGUI() :: inventory:
+  set {_title} to rpp_GetStatGUI_Title() # GUI 타이틀 로드
+  set {_icon.sft} to createIcon_Sft() # 제작한 신속 아이콘 로드
+  set {_icon.ftl} to createIcon_Ftl() # 제작한 치명 아이콘 로드
+  set {_inv} to chest with 3 row named {_title} # {_title}을 이름으로 갖고 3줄인 창고 GUI를 생성
+  set slot 11 of {_inv} to {_icon.sft} # 11번째 슬롯에 신속 아이콘을 배치
+  set slot 15 of {_inv} to {_icon.ftl} # 15번째 슬롯에 치명 아이콘을 배치
+```
+- 생성한 GUI를 반환하고 GUI생성을 마무리합니다.
+```
+function statGUI() :: inventory:
+  set {_title} to rpp_GetStatGUI_Title() # GUI 타이틀 로드
+  set {_icon.sft} to createIcon_Sft() # 제작한 신속 아이콘 로드
+  set {_icon.ftl} to createIcon_Ftl() # 제작한 치명 아이콘 로드
+  set {_inv} to chest with 3 row named {_title} # {_title}을 이름으로 갖고 3줄인 창고 GUI를 생성
+  set slot 11 of {_inv} to {_icon.sft} # 11번째 슬롯에 신속 아이콘을 배치
+  set slot 15 of {_inv} to {_icon.ftl} # 15번째 슬롯에 치명 아이콘을 배치
+  return {_inv}
+```
+- 이제 다음과 같이 함수를 호출하여 GUI를 불러와 오픈할 수 있습니다.
+```
+command /statGUI:
+  trigger:
+    open statGUI() to player
+```
+- 이제 쉬프트+좌클릭으로 스텟 1업, 쉬프트+우클릭으로 레벨업시 지급받는 스텟만큼 스텟의 상승이 가능합니다.
+- 마지막으로 스텟 업그레이드 시 새로고침될 GUI를 변경해준다면 스텟 GUI의 제작이 완료됩니다.
+- stat-events.sk 에 해당 이벤트가 존재합니다.
+```
+#스텟 업그레이드
+on inventory click:
+  if name of event-inventory contains rpp_GetStatGUI_Title(): # 클릭한 인벤토리가 스킬창일 때
+    cancel event
+    set {_itemName} to name of clicked item # 클릭한 아이템 이름
+    set {_point} to rpp_GetLevelUpPoint() # 1레벨당 지급받는 포인트
+		
+    if {_itemName} contains rpp_GetStatGUI_Sft_Name(): # 신속 스텟
+      if click type is left mouse button with shift: # 쉬프트 + 좌클릭
+        rpp_AddPlayerStat_Sft(player, 1) # 스텟 1 증가
+      else if click type is right mouse button with shift: # 쉬프트 + 우클릭
+        rpp_AddPlayerStat_Sft(player, {_point}) # 1렙당 지급받는 포인트만큼 증가
+				
+    else if {_itemName} contains rpp_GetStatGUI_Ftl_Name(): # 치명 스텟
+      if click type is left mouse button with shift: # 쉬프트 + 좌클릭
+        rpp_AddPlayerStat_Ftl(player, 1) # 스텟 1 증가
+      else if click type is right mouse button with shift: # 쉬프트 + 우클릭
+        rpp_AddPlayerStat_Ftl(player, {_point}) # 1렙당 지급받는 포인트만큼 증가
+				
+    else if {_itemName} contains rpp_GetStatGUI_Ptn_Name(): # 인내 스텟
+      if click type is left mouse button with shift: # 쉬프트 + 좌클릭
+        rpp_AddPlayerStat_Ptn(player, 1) # 스텟 1 증가
+      else if click type is right mouse button with shift: # 쉬프트 + 우클릭
+        rpp_AddPlayerStat_Ptn(player, {_point}) # 1렙당 지급받는 포인트만큼 증가
+				
+    else if {_itemName} contains rpp_GetStatGUI_Skl_Name(): # 숙련 스텟
+      if click type is left mouse button with shift: # 쉬프트 + 좌클릭
+        rpp_AddPlayerStat_Skl(player, 1) # 스텟 1 증가
+      else if click type is right mouse button with shift: # 쉬프트 + 우클릭
+        rpp_AddPlayerStat_Skl(player, {_point}) # 1렙당 지급받는 포인트만큼 증가
+				
+    else if {_itemName} contains rpp_GetStatGUI_Spr_Name(): # 제압 스텟
+      if click type is left mouse button with shift: # 쉬프트 + 좌클릭
+        rpp_AddPlayerStat_Spr(player, 1) # 스텟 1 증가
+      else if click type is right mouse button with shift: # 쉬프트 + 우클릭
+        rpp_AddPlayerStat_Spr(player, {_point}) # 1렙당 지급받는 포인트만큼 증가
+
+    open rpp_GetStatGUI(player) to player # 스텟창 새로고침 << 여기를 수정합니다.
+```
+- 가장 마지막줄을 다음과 같이 위에서 제작한 함수로 변경합니다.
+```
+#스텟 업그레이드
+on inventory click:
+  if name of event-inventory contains rpp_GetStatGUI_Title(): # 클릭한 인벤토리가 스킬창일 때
+    cancel event
+    set {_itemName} to name of clicked item # 클릭한 아이템 이름
+    set {_point} to rpp_GetLevelUpPoint() # 1레벨당 지급받는 포인트
+		
+    if {_itemName} contains rpp_GetStatGUI_Sft_Name(): # 신속 스텟
+      if click type is left mouse button with shift: # 쉬프트 + 좌클릭
+        rpp_AddPlayerStat_Sft(player, 1) # 스텟 1 증가
+      else if click type is right mouse button with shift: # 쉬프트 + 우클릭
+        rpp_AddPlayerStat_Sft(player, {_point}) # 1렙당 지급받는 포인트만큼 증가
+				
+    else if {_itemName} contains rpp_GetStatGUI_Ftl_Name(): # 치명 스텟
+      if click type is left mouse button with shift: # 쉬프트 + 좌클릭
+        rpp_AddPlayerStat_Ftl(player, 1) # 스텟 1 증가
+      else if click type is right mouse button with shift: # 쉬프트 + 우클릭
+        rpp_AddPlayerStat_Ftl(player, {_point}) # 1렙당 지급받는 포인트만큼 증가
+				
+    else if {_itemName} contains rpp_GetStatGUI_Ptn_Name(): # 인내 스텟
+      if click type is left mouse button with shift: # 쉬프트 + 좌클릭
+        rpp_AddPlayerStat_Ptn(player, 1) # 스텟 1 증가
+      else if click type is right mouse button with shift: # 쉬프트 + 우클릭
+        rpp_AddPlayerStat_Ptn(player, {_point}) # 1렙당 지급받는 포인트만큼 증가
+				
+    else if {_itemName} contains rpp_GetStatGUI_Skl_Name(): # 숙련 스텟
+      if click type is left mouse button with shift: # 쉬프트 + 좌클릭
+        rpp_AddPlayerStat_Skl(player, 1) # 스텟 1 증가
+      else if click type is right mouse button with shift: # 쉬프트 + 우클릭
+        rpp_AddPlayerStat_Skl(player, {_point}) # 1렙당 지급받는 포인트만큼 증가
+				
+    else if {_itemName} contains rpp_GetStatGUI_Spr_Name(): # 제압 스텟
+      if click type is left mouse button with shift: # 쉬프트 + 좌클릭
+        rpp_AddPlayerStat_Spr(player, 1) # 스텟 1 증가
+      else if click type is right mouse button with shift: # 쉬프트 + 우클릭
+        rpp_AddPlayerStat_Spr(player, {_point}) # 1렙당 지급받는 포인트만큼 증가
+
+    open statGUI() to player # 스텟창 새로고침 << 여기를 수정합니다.
+```
