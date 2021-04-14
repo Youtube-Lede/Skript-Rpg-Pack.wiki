@@ -14,6 +14,26 @@ command /getExp:
   trigger:
     rpp_RunExp(player, 1)
 ```
+
+***
+
+### 레벨업에 필요한 경험치는 어떻게 확인하나요?
+- stat-exp.sk 에서 다음 함수를 제공합니다.
+```
+- rpp_GetVar_ExpSystem() :: numbers:
+  ㄴ 레벨업 경험치 변수 배열을 반환합니다.
+
+- rpp_GetNextLevelRequiredExp(level:number) :: number:
+  ㄴ 다음 레벨까지 필요한 경험치를 반환합니다.
+```
+- 제공되는 함수를 이용하여 다음과 같이 사용할 수 있습니다.
+```
+command /getNextLevelExp [<number>]:
+  trigger:
+    set {_nextExp} torpp_GetNextLevelRequiredExp(arg 1)
+    send "%arg 1% -> %arg 1 + 1% 까지 필요한 경험치는 %{_nextExp}% 입니다."
+```
+
 ## 스텟
 ### 옵션에서 설정한 기본 스텟들을 다른 스크립트에서 어떻게 불러오나요?
 - stat-setting.sk 에서 다음 함수를 제공합니다.
@@ -189,7 +209,6 @@ command /state:
 ```
 
 ***
-
 
 ### 옵션에서 설정한 메인 스텟의 세부 스텟 증가 비율을 다른 스크립트에서 어떻게 불러오나요?
 - stat-setting.sk 에서 다음 함수를 제공합니다.
