@@ -34,6 +34,25 @@ command /getNextLevelExp [<number>]:
     send "%arg 1% -> %arg 1 + 1% 까지 필요한 경험치는 %{_nextExp}% 입니다."
 ```
 
+***
+
+### 레벨과 경험치 데이터는 어떻게 생성/초기화 하나요?
+- stat-exp.sk 에서 다음 함수를 제공합니다.
+```
+- rpp_InitExp(p:offlineplayer)
+```
+- 제공되는 함수를 이용하여 다음과 같이 사용할 수 있습니다.
+```
+on first join:
+  rpp_InitExp(player)
+  send "%player%의 EXP 데이터를 생성하였습니다." to console
+
+command /resetExp [<offlineplayer>]:
+  tirgger:
+    rpp_InitExp(arg 1)
+    send "%arg 1%의 EXP 데이터를 초기화 하였습니다." to player
+```
+ 
 ## 스텟
 ### 옵션에서 설정한 기본 스텟들을 다른 스크립트에서 어떻게 불러오나요?
 - stat-setting.sk 에서 다음 함수를 제공합니다.
