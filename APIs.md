@@ -69,7 +69,52 @@ command /reloadExp:
     rpp_Reload_ExpSystem()
     send "레벨업에 필요한 경험치량을 재설정 하였습니다."
 ```
- 
+
+***
+
+### 플레이어의 레벨과 경험치는 어떻게 설정 및 반환할 수 있나요?
+- 다음 함수들을 이용하여 플레이어의 레벨과 경험치를 설정할 수 있습니다.
+- stat-exp.sk 에서 다음 함수를 제공합니다.
+```
+- rpp_SetPlayerLevel(p:offlineplayer, level:number)
+  ㄴ 플레이어의 레벨을 설정합니다.
+
+- rpp_SetPlayerExp(p:offlineplayer, exp:number)
+  ㄴ 플레이어의 경험치를 설정합니다.
+```
+- 다음 함수들을 이용하여 플레이어의 레벨과 경험치를 불러올 수 있습니다.
+- stat-exp.sk 에서 다음 함수를 제공합니다.
+```
+- rpp_GetPlayerLevel(p:offlineplayer) :: number:
+  ㄴ 플레이어의 레벨을 불러올 수 있습니다.
+
+- rpp_GetPlayerExp(p:offlineplayer) :: number:
+  ㄴ 플레이어의 경험치를 불러올 수 있습니다.
+```
+- 제공되는 함수를 이용하여 다음과 같이 사용할 수 있습니다.
+```
+command /resetLevel:
+  trigger:
+    rpp_SetPlayerLevel(player, 0)
+
+command /expInfo:
+  trigger:
+    set {_level} to rpp_GetPlayerLevel(player)
+    set {_exp} to rpp_GetPlayerExp(player)
+    send "플레이어의 현재 레벨은 %{_level}%, 경험치는 %{_exp}% 입니다"
+```
+- 주의사항
+```
+# 플레이어 경험치 설정 시 rpp_RunExp() 함수를 호출해야 레벨업 반영이 가능합니다.
+# 따라서 rpp_SetPlayerLevel() 함수로 플레이어의 경험치를 설정 한 이후에 다음과 같이 rpp_RunExp() 함수의 호출이 권장됩니다.
+
+command /setExp [<number>]:
+  trigger:
+    rpp_SetPlayerExp(player, arg 1) # 플레이어의 경험치를 설정합니다.
+    rpp_RunExp(player, 0) # 설정한 경험치를 확인하여 레벨업을 진행합니다.
+```
+
+
 ## 스텟
 ### 옵션에서 설정한 기본 스텟들을 다른 스크립트에서 어떻게 불러오나요?
 - stat-setting.sk 에서 다음 함수를 제공합니다.
