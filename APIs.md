@@ -52,6 +52,23 @@ command /resetExp [<offlineplayer>]:
     rpp_InitExp(arg 1)
     send "%arg 1%의 EXP 데이터를 초기화 하였습니다." to player
 ```
+
+***
+
+
+### 레벨업에 필요한 경험치는 어떻게 재설정 하나요?
+- stat-setting.sk 에서 경험치 관련 옵션을 수정하고 다음 함수를 실행할 수 있습니다.
+- stat-exp.sk 에서 다음 함수를 제공합니다.
+```
+- rpp_Reload_ExpSystem()
+```
+- 제공되는 함수를 이용하여 다음과 같이 사용할 수 있습니다.
+```
+command /reloadExp:
+  trigger:
+    rpp_Reload_ExpSystem()
+    send "레벨업에 필요한 경험치량을 재설정 하였습니다."
+```
  
 ## 스텟
 ### 옵션에서 설정한 기본 스텟들을 다른 스크립트에서 어떻게 불러오나요?
