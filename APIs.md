@@ -30,7 +30,7 @@ command /getExp:
 ```
 command /getNextLevelExp [<number>]:
   trigger:
-    set {_nextExp} torpp_GetNextLevelRequiredExp(arg 1)
+    set {_nextExp} to rpp_GetNextLevelRequiredExp(arg 1)
     send "%arg 1% -> %arg 1 + 1% 까지 필요한 경험치는 %{_nextExp}% 입니다."
 ```
 
