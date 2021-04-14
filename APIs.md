@@ -17,6 +17,22 @@ command /allPlayer:
     send "지금까지 서버에 %{_size}%명의 플레이어가 방문하였습니다."
 ```
 
+***
+
+### 플레이어가 서버에 최초로 접속한 시간은 어떻게 불러오나요?
+- stat-player.sk 에서 다음 함수를 제공합니다.
+```
+- rpp_GetFirstJoin(p:offlineplayer) :: date:
+```
+- 제공되는 함수를 이용하여 다음과 같이 사용할 수 있습니다.
+```
+command /firstjoin:
+  trigger:
+    set {_date} to rpp_GetFirstJoin(player) # 플레이어의 최초 접속일을 불러옵니다.
+    set {_readable} to rpp_TimeFormatted({_date}) # date 정보를 읽을 수 있도록 변환합니다.
+    send "당신의 최초 접속일은 %{_readable}% 입니다."
+```
+
 ## 레벨과 경험치
 ### 레벨과 경험치 옵션은 어떻게 불러오나요?
 - stat-setting.sk 에서 다음 함수를 제공합니다.
