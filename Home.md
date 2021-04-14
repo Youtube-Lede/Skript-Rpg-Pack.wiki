@@ -57,8 +57,8 @@
 - [플레이어의 플레이타임 불러오기](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/APIs#%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EC%9D%98-%ED%94%8C%EB%A0%88%EC%9D%B4%ED%83%80%EC%9E%84%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%B6%88%EB%9F%AC%EC%98%A4%EB%82%98%EC%9A%94)
 - [플레이어의 접속 기록이 존재하는지 확인하기](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/APIs#%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EC%9D%98-%EC%A0%91%EC%86%8D-%EA%B8%B0%EB%A1%9D%EC%9D%B4-%EC%A1%B4%EC%9E%AC%ED%95%98%EB%8A%94%EC%A7%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%99%95%EC%9D%B8%ED%95%98%EB%82%98%EC%9A%94)
 
-### GUI
-## [커스텀 GUI 생성하기](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/APIs#gui%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%A0%9C%EC%9E%91%ED%95%98%EB%82%98%EC%9A%94)
+## GUI
+- [커스텀 GUI 생성하기](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/APIs#gui%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%A0%9C%EC%9E%91%ED%95%98%EB%82%98%EC%9A%94)
 
 ## 정보
 ### 스텟
