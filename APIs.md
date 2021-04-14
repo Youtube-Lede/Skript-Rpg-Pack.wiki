@@ -1,4 +1,29 @@
 ## 레벨과 경험치
+### 레벨과 경험치 옵션은 어떻게 불러오나요?
+- stat-setting.sk 에서 다음 함수를 제공합니다.
+```
+- rpp_GetLevelUpPoint() :: number:
+  ㄴ 레벨업 시 지급할 스텟포인트 반환
+
+- rpp_GetLevelUpExp() :: number:
+  ㄴ 최초 레벨업 시 필요한 경험치량을 반환
+
+- rpp_GetLevelUpExpRate() :: number:
+  ㄴ 레벨업 필요 경험치의 증가량을 반환
+
+- rpp_GetMaxLevel() :: number:
+  ㄴ 최대 레벨을 반환
+```
+- 제공되는 함수를 이용하여 다음과 같이 사용할 수 있습니다.
+```
+command /point:
+  trigger:
+    set {_point} to rpp_GetLevelUpPoint()
+    send "레벨업 지급 포인트는 %{_point}%포인트 입니다."
+```
+
+***
+
 ### 플레이어에게 경험치는 어떻게 지급하나요?
 - stat-exp.sk 에서 다음 함수를 제공합니다.
 ```
