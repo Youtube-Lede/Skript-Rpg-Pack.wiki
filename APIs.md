@@ -65,6 +65,21 @@ command /quit [<offlineplayer>]:
     send "%arg 1%님이 퇴장한 시간은 %{_readable}% 입니다."
 ```
 
+***
+
+### 플레이어의 플레이타임은 어떻게 불러오나요?
+- stat-player.sk 에서 다음 함수를 제공합니다.
+```
+- rpp_GetPlayTime(p:offlineplayer) :: timespan:
+```
+- 제공되는 함수를 이용하여 다음과 같이 사용할 수 있습니다.
+```
+command /playtime:
+  trigger:
+    set {_time} to rpp_GetPlayTime(player)
+    send "플레이타임 : %{_time}%" to player
+```
+
 ## 레벨과 경험치
 ### 레벨과 경험치 옵션은 어떻게 불러오나요?
 - stat-setting.sk 에서 다음 함수를 제공합니다.
