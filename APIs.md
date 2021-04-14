@@ -35,6 +35,22 @@ command /firstjoin:
 
 ***
 
+### 플레이어가 서버에서 퇴장한 시간은 어떻게 불러오나요?
+- stat-player.sk 에서 다음 함수를 제공합니다.
+```
+- rpp_GetQuit(p:offlineplayer) :: date:
+```
+- 제공되는 함수를 이용하여 다음과 같이 사용할 수 있습니다.
+```
+command /quit [<offlineplayer>]:
+  trigger:
+    set {_date} to rpp_GetQuit(arg 1) # 플레이어가 퇴장한 시간을 불러옵니다.
+    set {_readable} to rpp_TimeFormatted({_date}) # date 정보를 읽을 수 있도록 변환합니다.
+    send "%arg 1%님이 퇴장한 시간은 %{_readable}% 입니다."
+```
+
+***
+
 ### 플레이어가 서버에 마지막으로 접속한 시간은 어떻게 불러오나요?
 - stat-player.sk 에서 다음 함수를 제공합니다.
 ```
