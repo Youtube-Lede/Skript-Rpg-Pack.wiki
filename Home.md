@@ -51,8 +51,9 @@
 
 ### 플레이 정보
 - [서버에 접속한 적 있는 모든 플레이어 목록 불러오기](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/APIs#%EC%84%9C%EB%B2%84%EC%97%90-%EC%A0%91%EC%86%8D%ED%95%9C-%EC%A0%81%EC%9D%B4-%EC%9E%88%EB%8A%94-%EB%AA%A8%EB%93%A0-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4-%EB%AA%A9%EB%A1%9D%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%B6%88%EB%9F%AC%EC%98%A4%EB%82%98%EC%9A%94)
-- [플레이어의 최초 접속 시간 불러오기](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/APIs#%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EA%B0%80-%EC%84%9C%EB%B2%84%EC%97%90-%EC%B5%9C%EC%B4%88%EB%A1%9C-%EC%A0%91%EC%86%8D%ED%95%9C-%EC%8B%9C%EA%B0%84%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%B6%88%EB%9F%AC%EC%98%A4%EB%82%98%EC%9A%94)
-- [플레이어의 최근 접속 시간 불러오기](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/APIs#%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EA%B0%80-%EC%84%9C%EB%B2%84%EC%97%90-%EB%A7%88%EC%A7%80%EB%A7%89%EC%9C%BC%EB%A1%9C-%EC%A0%91%EC%86%8D%ED%95%9C-%EC%8B%9C%EA%B0%84%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%B6%88%EB%9F%AC%EC%98%A4%EB%82%98%EC%9A%94)
+- [플레이어의 최초 서버 접속 시간 불러오기](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/APIs#%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EA%B0%80-%EC%84%9C%EB%B2%84%EC%97%90-%EC%B5%9C%EC%B4%88%EB%A1%9C-%EC%A0%91%EC%86%8D%ED%95%9C-%EC%8B%9C%EA%B0%84%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%B6%88%EB%9F%AC%EC%98%A4%EB%82%98%EC%9A%94)
+- [플레이어의 최근 서버 접속 시간 불러오기](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/APIs#%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EA%B0%80-%EC%84%9C%EB%B2%84%EC%97%90-%EB%A7%88%EC%A7%80%EB%A7%89%EC%9C%BC%EB%A1%9C-%EC%A0%91%EC%86%8D%ED%95%9C-%EC%8B%9C%EA%B0%84%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%B6%88%EB%9F%AC%EC%98%A4%EB%82%98%EC%9A%94)
+- [플레이어의 서버 퇴장 시간 불러오기](https://github.com/Youtube-Lede/Skript-Rpg-Pack/wiki/APIs#%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4%EA%B0%80-%EC%84%9C%EB%B2%84%EC%97%90%EC%84%9C-%ED%87%B4%EC%9E%A5%ED%95%9C-%EC%8B%9C%EA%B0%84%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%B6%88%EB%9F%AC%EC%98%A4%EB%82%98%EC%9A%94)
 
 ## 정보
 ### 스텟
