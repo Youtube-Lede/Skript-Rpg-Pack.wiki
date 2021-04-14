@@ -114,6 +114,25 @@ command /setExp [<number>]:
     rpp_RunExp(player, 0) # 설정한 경험치를 확인하여 레벨업을 진행합니다.
 ```
 
+***
+
+### 설정한 레벨과 경험치는 어떻게 경험치바에 반영하나요?
+- stat-exp.sk 에서 다음 함수를 제공합니다.
+```
+- rpp_ApplyExpSystem(p:offlineplayer)
+```
+- 제공되는 함수를 이용하여 다음과 같이 사용할 수 있습니다.
+```
+command /levelUp:
+  trigger:
+    set {_max} to rpp_GetMaxLevel() # 옵션에 설정한 최대 레벨을 불러옵니다.
+    set {_level} to rpp_GetPlayerLevel(player) # 플레이어의 현재 레벨을 불러옵니다.
+    set {_levelUp} to {_level} + 1
+    if {_levelUp} > {_max}:
+      set {_levelUp} to {_max}
+    rpp_SetPlayerLevel(player, {_levelUp}) # 플레이어의 레벨을 설정합니다.
+    rpp_ApplyExpSystem(player) # 설정한 레벨과 경험치를 경험치바에 반영합니다.
+```
 
 ## 스텟
 ### 옵션에서 설정한 기본 스텟들을 다른 스크립트에서 어떻게 불러오나요?
