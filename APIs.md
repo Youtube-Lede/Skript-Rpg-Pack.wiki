@@ -80,6 +80,21 @@ command /playtime:
     send "플레이타임 : %{_time}%" to player
 ```
 
+***
+
+### 플레이어의 접속 기록이 존재하는지 어떻게 확인하나요?
+- stat-player.sk 에서 다음 함수를 제공합니다.
+```
+- rpp_IsPlayed(p:offlineplayer) :: boolean:
+  ㄴ 접속 기록이 존재한다면 true, 아니라면 false를 반환합니다.
+```
+- 제공되는 함수를 이용하여 다음과 같이 사용할 수 있습니다.
+```
+on join:
+  if rpp_IsPlayed(p:offlineplayer) is true:
+    send "최초 방문을 환영합니다!" to player
+```
+
 ## 레벨과 경험치
 ### 레벨과 경험치 옵션은 어떻게 불러오나요?
 - stat-setting.sk 에서 다음 함수를 제공합니다.
