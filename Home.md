@@ -1,4 +1,5 @@
 ## 개발자 정보
+- Auther - Lede
 - [Blog - Lede's Archive](https://lede-archive.tistory.com/)
 - [Youtube](https://www.youtube.com/channel/UCgwJYHQsbW_cPWfOFXo0XXQ)
 - [Discord - AnotherLevel Official](https://discord.gg/ZZc7fBK)
