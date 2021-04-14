@@ -1,5 +1,5 @@
 ## 개발자 정보
-- [BLOG](https://lede-archive.tistory.com/)
+- [Blog](https://lede-archive.tistory.com/)
 - [Youtube](https://www.youtube.com/channel/UCgwJYHQsbW_cPWfOFXo0XXQ)
 - [Discord - AnotherLevel Official](https://discord.gg/ZZc7fBK)
 - [Discord - MingCraft](https://discord.gg/49HEWTA)
